@@ -1,0 +1,1 @@
+{"virtualbox":{"/var/www/html":{"create":true,"guestpath":"/var/www/html","hostpath":"C:/projet-infra-simple/minigame","disabled":false,"__vagrantfile":true}}}
